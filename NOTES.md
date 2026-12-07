@@ -1,6 +1,8 @@
-## Password Vault 1.0.6
+## Password Vault 1.0.7
 
 The first release on torusapps.com.
+
+- Fixed in 1.0.7: the app no longer closes straight after opening on Android 11.
 
 A private, offline password manager for Android.
 
