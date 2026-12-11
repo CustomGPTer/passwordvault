@@ -1,8 +1,12 @@
-## Password Vault 1.0.7
+## Password Vault 1.0.8
 
-The first release on torusapps.com.
+The password checker now matches the Password Checker app: the same ratings, the same crack times and the same look.
 
-- Fixed in 1.0.7: the app no longer closes straight after opening on Android 11.
+- A score out of 4, from Very weak to Very strong
+- Who could crack it: eight attackers in two groups, "If someone has your phone" and "If your password leaks or a file is copied", each with a time. Tap a card to see how it was worked out
+- PINs are rated as phone PINs (up to 16 digits), with a note explaining why a longer number rates differently
+- How an attacker sees it, and what to fix
+- Warns when a password is in lists of leaked passwords, checked on your phone
 
 A private, offline password manager for Android.
 
