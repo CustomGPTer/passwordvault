@@ -1,6 +1,8 @@
-## Password Vault 1.0.8
+## Password Vault 1.0.9
 
-The password checker now matches the Password Checker app: the same ratings, the same crack times and the same look.
+- Easier to read in the light theme: the checker's coloured text is deeper, so it stands out clearly on white.
+
+New in 1.0.8: the password checker now matches the Password Checker app: the same ratings, the same crack times and the same look.
 
 - A score out of 4, from Very weak to Very strong
 - Who could crack it: eight attackers in two groups, "If someone has your phone" and "If your password leaks or a file is copied", each with a time. Tap a card to see how it was worked out
