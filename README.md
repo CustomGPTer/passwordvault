@@ -2,7 +2,7 @@
 
 <h1 align="center">Password Vault</h1>
 
-<p align="center"><b>An encrypted password manager that never goes online.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
+<p align="center"><b>An offline password manager built to resist cracking.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
 <p align="center"><a href="https://torusapps.com/passwordvault/"><b>Download Password Vault APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/passwordvault/privacy/">Privacy policy</a></p>
 
@@ -10,11 +10,25 @@
 
 ## About Password Vault
 
-Password Vault keeps your passwords and notes in an encrypted vault on your phone, with fingerprint unlock, a password generator, clipboard clearing and encrypted backups you hold. No internet permission, no account.
+Password Vault locks your passwords, notes and secrets in an AES-256 encrypted vault on your phone. Your master password is stretched with Argon2id, so every guess an attacker makes is slow and costly, and the vault is tied to your phone's own security chip, so a copied vault file is no use on its own. It has no internet permission at all: no cloud, no account, no adverts.
 
-- Encrypted vaults kept on your phone, protected by your master password and, if you like, your fingerprint
-- Encrypted backups you control
-- No internet permission, no adverts, no tracking, no account
+### Security
+
+- **AES-256 encryption:** everything in the vault, and every backup, is sealed with AES-256-GCM, which also detects any tampering.
+- **Argon2id key stretching:** a deliberately slow, memory-hungry step that makes guessing your master password at scale impractical, even on cracking rigs.
+- **Tied to your phone's security chip:** a key in Android's hardware key store binds the vault to your phone, so a copied vault file can't be opened anywhere else. On Android 15 and later it only works while the phone is unlocked.
+- **Growing waits after wrong tries:** up to 3 hours between attempts, and deleting the record of wrong tries doesn't reset the count.
+- **Optional fingerprint step:** after your PIN or password, the phone asks for your fingerprint or screen lock before the PIN or password is even tried.
+- **Recovery code:** gets you back in if you forget your master password. Nobody else, including the developer, can open your vault.
+
+### Features
+
+- **Password generator:** random passwords, passphrases and PINs, with presets.
+- **Crack-time checker:** a score out of 4, how long eight kinds of attacker would take to crack each password, what to fix, and a warning if it's in a leaked-password list (checked on your phone).
+- **Fingerprint unlock**, favourites, categories, search, notes and several separate vaults.
+- **Clipboard clearing:** copied passwords are wiped after a time you choose.
+- **Encrypted backups you control:** each export is checked after it's made, and you can preview a backup before restoring it.
+- **Private by design:** no internet permission, no adverts, no tracking, no account. Android cloud backup is switched off for the vault.
 
 ## Download the Password Vault APK
 
