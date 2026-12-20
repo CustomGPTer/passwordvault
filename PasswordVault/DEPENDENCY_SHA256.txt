@@ -1,0 +1,12 @@
+9aab326d9492800991854360ac248f493ce7f7c3183519309b78ace9e240f6f6  libs/annotation-jvm-1.8.2.jar
+12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa  libs/bcprov-jdk18on-1.87.jar
+a56e782b5b50811ac204073a355a21d915a2107fce13ec711331ad036f660fcc  libs/error_prone_annotations-2.41.0.jar
+dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0  libs/gson-2.13.2.jar
+766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7  libs/jsr305-3.0.2.jar
+f31cc53f105a7e48c093683bbd5437561d1233920513774b470805641bedbc09  libs/kotlin-stdlib-2.0.21.jar
+c24c8bb27bb320c4a93871501a7e5e0c61607638907b197aef675513d4c820be  libs/kotlinx-coroutines-core-jvm-1.6.4.jar
+8e6fc04e1a2efd2acbbc5503a1dc9d988166f99e4f1f51ef6b91c3a52077bdb1  libs/kotlinx-serialization-core-jvm-1.6.2.jar
+8d2718bb042e830b12b7fb10af26d0fba43de1f1f9ffe0a6b131d4d251aac2cc  libs/kotlinx-serialization-json-jvm-1.6.2.jar
+86ff5d879d4ac5e827ae3974c90fce1a25e7c2698538af833ed824efbfe4c06e  libs/tink-android-1.24.0.jar
+38efaebab09144eb1f4d4c9ff650e79df875a8d6c4539c105b079a606bb7db34  libs/zxcvbn-1.9.0.jar
+defd26dbc581f31d5029ee44999e104692eb030eabad7d9364c23d8f0b8fd859  tools/kotlin-serialization-plugin.jar

@@ -1,0 +1,9 @@
+# Password Vault
+
+Developed by Jonathan Jackson ©. Version 1.0.6, version code 7. Android 11 and above; package `uk.jj.passwordvault`.
+
+Build the signed release with `./gradlew assembleRelease` and run the core tests with `./gradlew test`. Install JDK 17 or newer, Bash, zip, Android SDK Platform 35 and Build Tools 35.0.0, and set ANDROID_HOME. The Gradle wrapper downloads its pinned distribution on first use; the project bundles its runtime libraries and compiler plugin, so the build itself does not depend on remote Maven repositories. Release APK: `app/build/outputs/apk/release/passwordvault-release.apk`.
+
+The security modules derive from LockBox v1.0.2, with separate storage, application identity, Keystore aliases and backup format. Version 1.0.6 retains PVXB1 backups and authenticated index encryption, supports legacy device bindings and biometric aliases, and tests synthetic backups created with versions 1.0.0–1.0.5. Distinct authenticated equal-revision index copies require an explicit choice; unsupported authenticated formats are preserved. Transactional switching preserves previous encrypted vaults and requires normal authentication to open the selected copy. Recovery acknowledgement is kept per vault. A verified-export receipt is recorded locally, separately from the encrypted index history and the activity callback. The app does not have internet permission. The signing configuration and key are private; reuse the exact key for updates. Release version metadata is centralised in release.properties; never change the package or lower versionCode.
+
+See QA_CHECKLIST.md for the physical-device release gate. Build the separately signed non-destructive instrumentation with `./gradlew assembleDeviceTests`. Automated core tests and instrumentation build success are not a substitute for testing native biometric and Samsung system UI behaviour.

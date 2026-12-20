@@ -1,0 +1,28 @@
+Password Vault — Open-source notices
+Developed by Jonathan Jackson ©
+
+Bundled runtime libraries:
+Kotlin Standard Library 2.0.21 — Apache License 2.0.
+Kotlinx Coroutines Core JVM 1.6.4 — Apache License 2.0.
+Kotlinx Serialization Core/JSON JVM 1.6.2 — Apache License 2.0.
+Google Tink Android 1.24.0 — Apache License 2.0.
+Bouncy Castle Provider 1.87 — Bouncy Castle MIT-style licence.
+Google Gson 2.13.2 — Apache License 2.0.
+AndroidX Annotation JVM 1.8.2 — Apache License 2.0.
+JSR-305 3.0.2 — Apache License 2.0.
+Error Prone Annotations 2.41.0 — Apache License 2.0.
+zxcvbn4j 1.9.0 — password strength estimation, used by the password checker. MIT License. © Nulab Inc. and the zxcvbn authors (Dropbox).
+Tink includes a repackaged Protocol Buffers implementation, BSD-3-Clause.
+
+Word list: EFF Large Wordlist for Passphrases, Joseph Bonneau and Electronic Frontier Foundation, 2016.
+Creative Commons Attribution 3.0 United States (CC BY 3.0 US).
+Original: https://www.eff.org/files/2016/07/18/eff_large_wordlist.txt
+Licence: https://creativecommons.org/licenses/by/3.0/us/
+The list is bundled unchanged; the app reads the words from it locally.
+
+Leaked-password list: the 100,000 most-used passwords, published by the UK National Cyber Security Centre, from SecLists (MIT License).
+The password checker reads it locally to warn when a password is in leaked lists. Nothing is sent anywhere.
+
+Password checker: the same engine as Password Checker by Jonathan Jackson.
+
+Full licence texts are supplied with these notices.

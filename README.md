@@ -8,6 +8,29 @@
 
 <p align="center"><img src="screens/passwordvault-1.webp" width="220" alt="Password Vault screen 1"> <img src="screens/passwordvault-2.webp" width="220" alt="Password Vault screen 2"> <img src="screens/passwordvault-3.webp" width="220" alt="Password Vault screen 3"></p>
 
+## Open source
+
+Password Vault is free and open source under the [GNU GPL version 3](LICENSE), with the additional terms in [NOTICE](NOTICE). Anyone can read the code, check what it does and build it themselves.
+
+- **Source code:** the [`PasswordVault/`](PasswordVault/) folder.
+- **How it is secured:** [SECURITY.md](SECURITY.md) explains what it protects against and how.
+- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds Password Vault from this code and confirms the published APK matches it file for file (apart from its signature).
+- **Forks are welcome,** but they must keep the credit "Based on Password Vault by Jonathan Jackson – torusapps.com" in their About screen, use their own name and icon, and stay under GPL-3.0.
+- **Questions and ideas:** [Torus Apps community](https://github.com/CustomGPTer/torus-community/discussions).
+
+### Build it yourself
+
+JDK 21 and the Android SDK:
+
+```
+cd PasswordVault
+echo "sdk.dir=/path/to/android-sdk" > local.properties
+./gradlew assembleRelease
+python3 ../.github/verify_apk.py PasswordVault.apk app/build/outputs/apk/release/passwordvault-release-unsigned.apk
+```
+
+Without the signing files the build is left unsigned. The last line compares your build with an APK downloaded from torusapps.com or the Releases page.
+
 ## About Password Vault
 
 Password Vault locks your passwords, notes and secrets in an AES-256 encrypted vault on your phone. Your master password is stretched with Argon2id, so every guess an attacker makes is slow and costly, and the vault is tied to your phone's own security chip, so a copied vault file is no use on its own. It has no internet permission at all: no cloud, no account, no adverts.

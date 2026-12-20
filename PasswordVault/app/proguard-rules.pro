@@ -1,0 +1,9 @@
+-dontwarn javax.naming.**
+-dontwarn org.bouncycastle.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.api.client.**
+-dontwarn org.joda.time.**
+-dontwarn com.google.crypto.tink.**
+-keepattributes *Annotation*, InnerClasses
+-renamesourcefileattribute SourceFile
