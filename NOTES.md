@@ -1,10 +1,8 @@
-## Password Vault 1.0.10
+Password Vault 1.0.11
 
-A stronger lock.
+New
+- Password Vault is now open source under the GNU GPL version 3. Anyone can read the code, check what it does and build it themselves: github.com/CustomGPTer/passwordvault
+- About has an "Open source (GPL-3.0)" row that opens the source code and licence.
+- Each release is now checked automatically against the published source, file for file.
 
-- New optional fingerprint step: after you enter your PIN or password, the phone asks for your fingerprint or screen lock, and only then is the PIN or password tried. Turn it on in Settings, Security.
-- If the record of wrong tries is ever deleted, the longest wait applies instead of the count starting again.
-- On Android 15 and later, the vault's security-chip key only works while the phone is unlocked.
-- Your vault updates itself the first time you unlock it with your PIN or password. After that, earlier versions can't open it.
-
-Download PasswordVault.apk below, or from https://torusapps.com/passwordvault/
+Nothing else has changed. Install over your current Password Vault to keep everything.
